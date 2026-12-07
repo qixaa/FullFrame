@@ -23,7 +23,7 @@ FullFrame 是一款面向 Windows 游戏玩家的桌面优化工具：一键优�
 
 > ⚠️ 市面上有打着「优化」幌子偷算力挖矿的软件。FullFrame 把自己的开销全部摊开实测，并给出三步自查方法，欢迎任何人验证——见下方[透明度章节](#它自己占多少-overhead--transparency)。
 
-## 🖼 界面总览（v1.2.6 实机截图）
+## 🖼 界面总览（v1.2.7 实机截图）
 
 ![纯净模式首页](images/ui-lite-home.png)
 *纯净模式 —— 启动即见的一屏主页：一键启动满帧、游戏护航，底部 Dock 直达全部功能*
@@ -107,13 +107,13 @@ FullFrame 是一款面向 Windows 游戏玩家的桌面优化工具：一键优�
 - **GitHub Release（安装版备用）**：[releases/latest](https://github.com/qixaa/FullFrame/releases/latest)
 - **绿色便携版（免安装）**：加入官方 QQ 群 **[1125964330](https://qm.qq.com/q/4VTdImU4XK)** 在群文件免费获取（同时提供内测新功能抢先体验与卡顿排查）
 
-系统要求：Windows 10 / 11（64 位）。安装版 83.6 MB（v1.2.6）。
+系统要求：Windows 10 / 11（64 位）。安装版 83.6 MB（v1.2.7）。
 
 SHA-256 校验：
 
 ```
-安装版          83b0f0523ea3fdae74db7c6ff1ee84a1b09f2b472a6596bcddf8150d0aa8fe24
-便携版（群文件） cbc6c24d5942ff7f27bdeca5b10dcaa950166fc920d683e6f825fde513e3346b
+安装版          41f02e930ee6a3c31f4835eefa0cc1075952da29a39306396876a73e5baafb94
+便携版（群文件） 050c891af92df534b7886981d589aebf5ccfa59ddb4bc1b7f663baaf41ff45b4
 ```
 
 ## ❓ FAQ
