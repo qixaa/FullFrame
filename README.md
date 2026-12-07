@@ -103,17 +103,17 @@ FullFrame 是一款面向 Windows 游戏玩家的桌面优化工具：一键优�
 
 ## ⬇ 下载 (Download)
 
-- **GitHub Release（备用，单文件整包）**：[releases/latest](https://github.com/qixaa/FullFrame/releases/latest)
-- **官网直链（主线路）**：https://fullfps.com/#download
-- 交流群：**1125964330**
+- **官网高速下载（安装版，推荐）**：https://fullfps.com/#download
+- **GitHub Release（安装版备用）**：[releases/latest](https://github.com/qixaa/FullFrame/releases/latest)
+- **绿色便携版（免安装）**：加入官方 QQ 群 **[1125964330](https://qm.qq.com/q/4VTdImU4XK)** 在群文件免费获取（同时提供内测新功能抢先体验与卡顿排查）
 
-系统要求：Windows 10 / 11（64 位）。安装版 104.0 MB / 便携版 121.9 MB。
+系统要求：Windows 10 / 11（64 位）。安装版 83.6 MB（v1.2.6）。
 
 SHA-256 校验：
 
 ```
-安装版  6ff13805834794c7164cafd87a6520ff53537d7d1a3a075043f9624b0b558b86
-便携版  d61300d9023c71a61e4da04e4a60e7c1a52b2c998f2c5fdd8342d81934dc8ac
+安装版          83b0f0523ea3fdae74db7c6ff1ee84a1b09f2b472a6596bcddf8150d0aa8fe24
+便携版（群文件） cbc6c24d5942ff7f27bdeca5b10dcaa950166fc920d683e6f825fde513e3346b
 ```
 
 ## ❓ FAQ
